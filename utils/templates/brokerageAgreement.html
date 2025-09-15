@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Seller–Portal Brokerage Agreement</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./css/brokerageAgreement.css" />
+  </head>
+  <body>
+    <div class="page centered">
+      <header class="letterhead">
+        <div class="brand">
+          <div class="brand-mark">GreenLand</div>
+          <div class="brand-sub">Brokerage Services</div>
+        </div>
+        <div class="doc-meta">
+          <div>Document: Brokerage Agreement</div>
+          <div>Date: <span data-name="doc_date">{{dateInYearFormat}}</span></div>
+        </div>
+      </header>
+      <div class="doc-title-block">
+        <h1>Brokerage Agreement (Seller to Portal)</h1>
+        <div class="subtitle">
+          Fixed Fee: 23,500 DKK payable on completion of the Purchase Agreement
+        </div>
+      </div>
+
+      <section class="intro card">
+        <p>
+          This Brokerage Agreement (the “Agreement”) is entered into as of
+          <span data-name="effective_date">{{dateInYearFormat}}</span>
+          (the “Effective Date”) by and between the seller identified below (the
+          “Seller”) and the portal identified below the GreenLand.
+        </p>
+      </section>
+
+      <section class="parties grid-2 card">
+        <div>
+          <h2>Seller</h2>
+          <div class="field">
+            <label>{{sellerName}}</label>
+            <div class="value" data-name="seller_name">Seller legal name</div>
+          </div>
+          <div class="field">
+            <label>Registration/ID</label>
+            <div class="value" data-name="seller_reg">{{cvr/cpr}}</div>
+          </div>
+          <div class="field">
+            <label>Address</label>
+            <div class="value multiline" data-name="seller_address">
+              {{sellerAddress}}
+            </div>
+          </div>
+          <div class="grid-2-compact">
+            <div class="field">
+              <label>Contact Person</label>
+              <div class="value" data-name="seller_contact">{{sellerName}}</div>
+            </div>
+            <div class="field">
+              <label>Phone</label>
+              <div class="value" data-name="seller_phone">{{sellerMobile}}</div>
+            </div>
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <div class="value" data-name="seller_email">{{sellerEmail}}</div>
+          </div>
+        </div>
+
+        <div>
+          <h2>GreenLand Selvsalg</h2>
+          <div class="field">
+            <label>Legal Name</label>
+            <div class="value" data-name="portal_name">GreenLand Selvsalg</div>
+          </div>
+          <div class="field">
+            <label>Registration/ID</label>
+            <div class="value" data-name="portal_reg">Sample CVR</div>
+          </div>
+          <div class="field">
+            <label>Address</label>
+            <div class="value multiline" data-name="portal_address">
+              Denmark
+            </div>
+          </div>
+          <div class="grid-2-compact">
+            <div class="field">
+              <label>Contact Person</label>
+              <div class="value" data-name="portal_contact">Larseeraq</div>
+            </div>
+            <div class="field">
+              <label>Phone</label>
+              <div class="value" data-name="portal_phone">+54 322242</div>
+            </div>
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <div class="value" data-name="portal_email">lce@pgij.com</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="deal card">
+        <h2>Deal Details</h2>
+        <div class="field">
+          <label>Asset/Property Description</label>
+          <div class="value multiline" data-name="asset_desc">
+           {{description}}
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="field">
+            <label>Listing/Reference ID</label>
+            <div class="value" data-name="listing_id">Optional</div>
+          </div>
+          <div class="field">
+            <label>Expected Price</label>
+            <div class="value" data-name="expected_price">
+                {{price}}
+            </div>
+          </div>
+          <div class="field">
+            <label>Buyer</label>
+            <div class="value" data-name="buyer_name">To be identified</div>
+          </div>
+        </div>
+        <div class="grid-2-compact">
+          <div class="field">
+            <label>Engagement Type</label>
+            <div class="value" data-name="engagement_type">Subscription</div>
+          </div>
+          <div class="field">
+            <label>Term</label>
+            <div class="value" data-name="term">
+              e.g., 180 days from Effective Date
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="fees card">
+        <h2>Brokerage Fee and Payment</h2>
+        <ol class="clauses">
+          <li>
+            Fixed Fee. The Seller shall pay to the Portal a fixed fee of
+            <b>23,500 DKK</b>
+            <span data-name="vat_included">plus applicable VAT</span>
+            (the “Brokerage Fee”).
+          </li>
+          <li>
+            Payment Trigger. The Brokerage Fee is due and payable upon
+            <span class="value" data-name="completion_definition"
+              >completion of the Purchase Agreement (closing), evidenced by
+              transfer of title/funds</span
+            >
+            (the “Completion”).
+          </li>
+          <li>
+            Payment Deadline. The Seller shall pay the Brokerage Fee within
+            <span data-name="payment_deadline_days">5</span>
+            business days of Completion by bank transfer to the account
+            designated below.
+          </li>
+          <li>
+            Bank Details.
+            <div class="bank-box">
+              <div>
+                Bank: <span class="value" data-name="bank_name">Denmark Bank</span>
+              </div>
+              <div>
+                Account/IBAN:
+                <span class="value" data-name="bank_iban">4294239249</span>
+              </div>
+              <div>
+                Reference:
+                <span class="value" data-name="bank_ref"
+                  >Invoice/Agreement ref.</span
+                >
+              </div>
+            </div>
+          </li>
+          <li>
+            Late Payment. Overdue amounts accrue interest at
+            <span data-name="late_rate">1.5%</span>
+            per month, plus reasonable costs of collection.
+          </li>
+        </ol>
+      </section>
+
+      <section class="scope card">
+        <h2>Scope and Obligations</h2>
+        <ol class="clauses">
+          <li>
+            Portal Services. The Portal will provide listing and marketing
+            services, handle buyer inquiries, and support documentation flow and
+            coordination up to Completion.
+          </li>
+          <li>
+            Seller Obligations. The Seller shall supply accurate information,
+            allow reasonable inspections/showings, cooperate in good faith, and
+            comply with applicable laws.
+          </li>
+          <li>
+            Protection Period. If the Seller completes a sale with a buyer
+            introduced by the Portal within
+            <span data-name="tail_months">3</span>
+            months after expiration/termination, the Brokerage Fee remains
+            payable.
+          </li>
+          <li>
+            Withdrawal/Failure to Complete. If Completion fails due to the
+            Seller’s default after an accepted offer, the Brokerage Fee (or an
+            agreed break fee of
+            <span data-name="break_fee_pct">50%</span>
+            of the Brokerage Fee) shall be payable.
+          </li>
+        </ol>
+      </section>
+
+      <section class="legal card">
+        <h2>Representations, Liability, and Disputes</h2>
+        <ol class="clauses">
+          <li>
+            Representations. The Seller represents it has authority to sell and
+            that information supplied to the Portal is true and not misleading.
+            The Portal represents it will perform with reasonable care and in
+            accordance with applicable law.
+          </li>
+          <li>
+            Confidentiality and Data. Non-public information will be kept
+            confidential. Personal data will be processed solely for marketing
+            and transaction purposes in accordance with applicable data
+            protection laws.
+          </li>
+          <li>
+            Limitation of Liability. Neither party is liable for indirect or
+            consequential damages. The Portal’s aggregate liability shall not
+            exceed the Brokerage Fee paid or payable.
+          </li>
+          <li>
+            Governing Law and Disputes. This Agreement is governed by
+            <span data-name="gov_law">the laws of Denmark</span>. Disputes shall
+            be resolved by
+            <span data-name="dispute_method"
+              >the courts of Copenhagen, Denmark</span
+            >, after good faith negotiation and optional mediation.
+          </li>
+          <li>
+            General. This is the entire agreement and may be amended only in
+            writing signed by both parties. Neither party may assign without
+            consent, except the Portal may assign to an affiliate with notice.
+            Force majeure applies to events beyond reasonable control.
+          </li>
+        </ol>
+      </section>
+
+      <section class="sign card">
+        <h2>Signatures</h2>
+        <div class="signature-grid">
+          <div class="sig">
+            <div class="sig-title">Seller</div>
+            <div class="sig-name">
+              <div class="value" data-name="sig_seller_entity">
+                {{sellerName}}
+              </div>
+            </div>
+            <div class="sig-line">By: ____________________________________</div>
+            <div class="sig-role">
+              Name/Title:
+              <span class="value" data-name="sig_seller_name_title"
+                >{{sellerName}}</span
+              >
+            </div>
+            <div class="sig-date">
+              Date:
+              <span class="value" data-name="sig_seller_date">{{dateInYearFormat}}</span>
+            </div>
+          </div>
+          <div class="sig">
+            <div class="sig-title">Broker</div>
+            <div class="sig-name">
+              <div class="value" data-name="sig_portal_entity">
+                GreenLand Selvsalg
+              </div>
+            </div>
+            <div class="sig-line">By: ____________________________________</div>
+            <div class="sig-role">
+              Name/Title:
+              <span class="value" data-name="sig_portal_name_title"
+                >Mr. Larseeraq</span
+              >
+            </div>
+            <div class="sig-date">
+              Date:
+              <span class="value" data-name="sig_portal_date">{{dateInYearFormat}}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div>
+          Confidential – Intended solely for the parties identified herein.
+        </div>
+        <div>
+          © <span class="year"></span> <span class="portal-name">Portal</span>.
+          All rights reserved.
+        </div>
+      </footer>
+    </div>
+    <script>
+      document.querySelector(".year").textContent = new Date().getFullYear(); // Optional: keep dynamic brand link to portal_name span if you set it later
+      function updatePortalBrand() {
+        const el = document.querySelector('[data-name="portal_name"]');
+        const v =
+          el && el.textContent.trim() ? el.textContent.trim() : "Portal";
+        const target = document.querySelector(".portal-name");
+        if (target) target.textContent = v;
+      }
+      updatePortalBrand(); // If you update [data-name="portal_name"] via script later, call updatePortalBrand() again.
+    </script>
+  </body>
+</html>

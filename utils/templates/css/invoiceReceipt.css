@@ -1,0 +1,125 @@
+/* ====== GLOBAL STYLES ====== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 40px auto;
+    max-width: 900px;
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Add a clean card-like container */
+body > div {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== HEADER ====== */
+.invoice-header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #444;
+    padding-bottom: 15px;
+}
+
+.invoice-header h1 {
+    font-size: 2.5rem;
+    color: #222;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* ====== COMPANY & CUSTOMER DETAILS ====== */
+.company-details, .customer-details {
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+.company-details strong {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* ====== TABLES ====== */
+.invoice-details table,
+.item-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.invoice-details th,
+.invoice-details td,
+.item-table th,
+.item-table td {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.item-table th {
+    background-color: #f4f6f9;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.item-table td {
+    background-color: #fff;
+}
+
+/* Zebra stripe rows */
+.item-table tbody tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+
+/* ====== TOTAL SECTION ====== */
+.total-section {
+    text-align: right;
+    margin-top: 30px;
+    font-size: 1rem;
+}
+
+.total-section p {
+    margin: 6px 0;
+    font-weight: bold;
+}
+
+.total-section p:last-child {
+    font-size: 1.2rem;
+    color: #000;
+    border-top: 2px solid #444;
+    padding-top: 10px;
+}
+
+/* ====== FOOTER NOTES ====== */
+.footer-notes {
+    margin-top: 50px;
+    font-size: 0.9rem;
+    color: #666;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+/* ====== PRINT STYLES ====== */
+@media print {
+    body {
+        background: #fff;
+        margin: 0;
+        box-shadow: none;
+    }
+
+    body > div {
+        box-shadow: none;
+        border: none;
+    }
+
+    .invoice-header h1 {
+        font-size: 2rem;
+    }
+}

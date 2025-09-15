@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice - Order # [Order Number]</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .invoice-header { text-align: center; margin-bottom: 30px; }
+        .invoice-header h1 { color: #333; }
+        .invoice-details, .customer-details, .company-details { margin-bottom: 20px; }
+        .invoice-details table, .item-table { width: 100%; border-collapse: collapse; }
+        .invoice-details th, .invoice-details td, .item-table th, .item-table td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        .item-table th { background-color: #f2f2f2; }
+        .total-section { text-align: right; margin-top: 20px; }
+        .total-section p { font-weight: bold; }
+        .footer-notes { margin-top: 40px; font-size: 0.9em; color: #555; }
+    </style>
+    <link rel="stylesheet" href="./css/invoiceReceipt.css">
+</head>
+<body>
+    <div class="invoice-header">
+        <h1>Invoice Receipt</h1>
+    </div>
+
+    <div class="company-details">
+        <p><strong>GreenLand Selvsalg</strong></p>
+        <p>Denmark</p>
+        <p>+911 93289298</p>
+        <p>abc@gmail.com</p>
+    </div>
+
+    <div class="invoice-details">
+        <table>
+            <tr>
+                <th>Invoice Number:</th>
+                <td>{{invoiceNumber}}</td>
+            </tr>
+            <tr>
+                <th>Invoice Date:</th>
+                <td>{{invoiceDate}}</td>
+            </tr>
+            <tr>
+                <th>Order Number:</th>
+                <td>{{orderNumber}}</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="customer-details">
+        <p><strong>Customer Details:</strong></p>
+        <p>{{buyerName}}</p>
+        <p>{{buyerEmail}}</p>
+        <p>{{buyerMobile}}</p>
+    </div>
+
+    <table class="item-table">
+        <thead>
+            <tr>
+                <th>Item Description</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{{itemName}}</td>
+                <td>{{quantity}}</td>
+                <td>{{amount}}</td>
+                <td>{{totalAmount}}</td>
+            </tr>
+            <!-- Add more rows for additional items -->
+        </tbody>
+    </table>
+
+    <div class="total-section">
+        <p>Subtotal: {{amount}}</p>
+        <p>Tax: {{taxAmount}}</p>
+        <p>Total Amount: {{totalAmount}}</p>
+    </div>
+
+    <div class="footer-notes">
+        <p>Thank you for your purchase!</p>
+    </div>
+</body>
+</html>
